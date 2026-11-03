@@ -1,0 +1,9 @@
+# The GUI itself needs only the Python standard library + Tkinter.
+# yt-dlp must be installed separately and available on PATH.
+
+# Recommended (install with pip or your package manager):
+yt-dlp>=2024.1.0
+
+# Optional — only needed on Windows if you want the date-updater
+# to also set the "Creation" timestamp (Last-Modified always works):
+# pywin32
