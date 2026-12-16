@@ -3,6 +3,7 @@
 
 android.api = 35
 android.minapi = 23
+android.build_tools_version = 35.0.0
 
 title = YouTube Central Downloader
 package.name = youtubecentral
