@@ -3,7 +3,8 @@
 
 android.api = 35
 android.minapi = 23
-android.build_tools_version = 35.0.0
+android.skip_update = True
+android.sdk_path = /home/runner/.android/sdk
 
 title = YouTube Central Downloader
 package.name = youtubecentral
