@@ -29,6 +29,13 @@ jobs:
           python3 -m pip install --user buildozer cython
           echo "$HOME/.local/bin" >> $GITHUB_PATH
 
+
+      - name: Configure Android SDK
+        run: |
+          mkdir -p "$HOME/.buildozer/android/platform"
+          echo "sdk.dir=$HOME/.buildozer/android/platform/android-sdk" > local.properties
+
+          
       - name: Build APK
         run: buildozer -v android debug
 
