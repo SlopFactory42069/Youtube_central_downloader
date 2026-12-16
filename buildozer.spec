@@ -1,6 +1,9 @@
 
 [app]
 
+android.api = 35
+android.minapi = 23
+
 title = YouTube Central Downloader
 package.name = youtubecentral
 package.domain = org.slopfactory
