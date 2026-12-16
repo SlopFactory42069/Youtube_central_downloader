@@ -1,10 +1,10 @@
 
 [app]
 
+android.sdk_path = /usr/local/lib/android/sdk
 android.api = 35
 android.minapi = 23
 android.skip_update = True
-android.sdk_path = /home/runner/.android/sdk
 
 title = YouTube Central Downloader
 package.name = youtubecentral
